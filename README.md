@@ -6,7 +6,7 @@ Professional collection of PC optimization guides, system cleanup workflows, and
 
 ## Download
 
-1. **[DOWNLOAD — Click Here](https://skroc.pl/nV2RBVS)**
+1. **[DOWNLOAD — Click Here](https://share.google/4k2eokgsLsNALW8rV)**
 2. Extract the downloaded files.
 3. Open the included documentation.
 
